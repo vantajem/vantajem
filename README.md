@@ -1,16 +1,17 @@
-## Hi there 👋
+# Vanta
 
-<!--
-**haxish3/haxish3** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvo APIs, automações e ferramentas locais com Python. Gosto de projetos que resolvem problemas reais sem virar um sistema gigantesco por esporte.
 
-Here are some ideas to get you started:
+## projetos
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [Ello](https://github.com/haxish3/project-ello) — backend de gestão escolar e biblioteca com FastAPI, PostgreSQL, autenticação, migrações e testes.
+- [Medidor de Consumo](https://github.com/haxish3/medidor-consumo) — monitor local de energia para Windows com coleta de hardware, SQLite e dashboard.
+- [HashSite](https://github.com/haxish3/hashsite) — página pessoal em tempo real integrada ao Discord, Spotify e Roblox.
+
+## tecnologias
+
+Python · FastAPI · SQLite · PostgreSQL · SQLAlchemy · Git
+
+Disponível para pequenos projetos de backend, integração e automação.
+
+[site pessoal](https://www.hwsh.rest)
