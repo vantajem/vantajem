@@ -16,3 +16,5 @@ Atualmente mantenho o **[port oficial Linux/Proton do GTA VI Spotify Radio](http
 Python · Rust · FastAPI · PostgreSQL · SQLite · SQLAlchemy · Linux · Git
 
 Disponível para pequenos projetos de backend, integração e automação.
+
+**Contato:** [vantajen@gmail.com](mailto:vantajen@gmail.com)
